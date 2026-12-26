@@ -1,0 +1,13 @@
+{
+  "name": "canopy-coop-relay",
+  "version": "1.0.0",
+  "description": "Zero-dependency WebSocket room-key relay server for Над морем яда (Canopy) co-op",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
